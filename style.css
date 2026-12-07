@@ -1,238 +1,382 @@
 /* Importar a fonte do Google Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800;900&family=Volkhov:wght@400;700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800;900&family=Volkhov:wght@400;700&display=swap");
 
 :root {
-    --text1: #fff;
-    --text2: #151617;
-    --text3: #0d5ca1;
-    --cor1: #292c2e;
-    --cor2: #b8d3e8;
-    --cor3: #6898d4;
-    --cor4: #F8F9FA;
+  --text1: #fff;
+  --text2: #151617;
+  --text3: #0c356a;
+  --text4: #40484b;
+  --text5: #003441;
+  --cor1: #292c2e;
+  --cor2: #b8d3e8;
+  --cor3: #598ac5;
+  --cor4: #f8f9fa;
+  --cor4: #144d99;
+  --bgcolor: #f9f9fa;
+  --bgcolor2: #f3f4f5;
+  --borderColor: #c0c8cb;
 }
 
 /* Definir a fonte principal para o corpo do documento */
 body {
-    font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bgcolor);
+}
+
+.button-custom {
+  width: 180px;
+  height: 50px;
+  background-color: var(--text3);
+  color: var(--text1);
+  border-radius: 24px;
+  border: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.button-custom:hover {
+  background-color: var(--cor4);
+}
+
+.button-outlined {
+  width: 180px;
+  height: 50px;
+  background-color: var(--text1);
+  color: var(--text3);
+  border: solid 1px var(--borderColor);
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.button-outlined:hover {
+  background-color: var(--bgcolor2);
 }
 
 .logo {
-    width: 10%;
+  width: 10%;
 }
 
 /* Estilo para os links na barra de navegação */
-.nav-item a {
-    color: var(--text3) !important;
-    font-weight: bold !important;
-    transition: transform 0.3s ease-in-out !important;
+.nav-link {
+  font-size: 16px;
+  color: var(--text3);
+  font-weight: bold;
+  transition: transform 0.3s ease-in-out;
 }
 
 .nav-item a:hover {
-    color: var(--cor3) !important;
-    transform: translateY(-5px) !important;
+  color: var(--cor3) !important;
+  transform: translateY(-5px) !important;
 }
 
 /* Estilo para o cabeçalho */
 header {
-    position: relative;
-    text-align: center;
-    color: var(--text1);
+  position: relative;
+  text-align: center;
+  color: var(--text1);
 }
 
 /* Estilo para a imagem no cabeçalho */
 header img {
-    max-width: 90%;
-    height: auto;
+  max-width: 90%;
+  height: 522px;
+  border-radius: 20px;
+  margin-top: 20px;
 }
 
-/* Estilo personalizado para a barra de navegação */
-.navbar {
-    position: absolute;
-    width: 100%;
-    z-index: 1000;
-    text-align: center;
+.navbar-content {
+  padding: 20px 70px 0px 70px;
+}
+
+.navbar-container {
+  display: flex;
+  width: 100%;
+  margin-top: 5px;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.navbar-logo {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.navbar-logo-text {
+  display: flex;
+  flex-direction: column;
+  width: 150px;
+  margin-left: 15px;
+}
+
+.navbar-logo-text p {
+  margin: 0;
+}
+
+.navbar-logo-name {
+  color: var(--text3);
+  font-weight: 600;
+}
+
+.navbar-logo-description {
+  color: var(--text4);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.navbar-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.navbar-actions .nav-links {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 /* Estilo personalizado para ajustar a posição do conteúdo do cabeçalho */
 .header-content {
-    position: relative;
-    z-index: 1;
-    padding-top: 100px;
+  position: relative;
+  z-index: 1;
+  padding-top: 100px;
+}
+
+.hero-section {
+  width: 1080px;
+  padding: 40px;
+  margin: -120px auto 0;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-section-container {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  gap: 15px;
+  margin-left: 70px;
+}
+
+.hero-section-info1 {
+  display: flex;
+  flex-direction: column;
+  width: 55%;
+  height: 330px;
+  gap: 20px;
+  padding: 30px;
+  background-color: var(--text1);
+  border: solid 1px var(--borderColor);
+  border-radius: 18px;
+}
+
+.hero-section-info1-description h6 {
+  font-size: 12px;
+  color: var(--text5);
+}
+
+.hero-section-info1-description p {
+  color: var(--text4);
+  margin-top: 20px;
+}
+
+.hero-section-info2 {
+  display: flex;
+  gap: 15px;
+  align-items: flex-end;
+}
+
+.hero-section-info2-description {
+  width: 120px;
+  height: 100px;
+  padding: 10px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  background-color: var(--bgcolor2);
+  border: solid 1px var(--borderColor);
+  border-radius: 18px;
+}
+
+.hero-section-info2-description p {
+  font-size: 12px;
 }
 
 /* Animação de pulso para o texto no cabeçalho */
-@keyframes pulse {
-    0% {
-        transform: scale(1);
-    }
+/* @keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
 
-    50% {
-        transform: scale(1.1);
-    }
+  50% {
+    transform: scale(1.1);
+  }
 
-    100% {
-        transform: scale(1);
-    }
-}
+  100% {
+    transform: scale(1);
+  }
+} */
 
 /* Estilo para o texto no cabeçalho */
-header h1 {
-    animation: pulse 2s infinite;
-    position: absolute;
-    top: 40%;
-    left: 10%;
-    transform: translate(-50%, -50%);
-    font-size: 40px;
-    margin: 0;
-}
+/* header h1 {
+  animation: pulse 2s infinite;
+  position: absolute;
+  top: 40%;
+  left: 10%;
+  transform: translate(-50%, -50%);
+  font-size: 40px;
+  margin: 0;
+} */
 
 /* Estilo para o parágrafo no cabeçalho */
-header p {
-    position: absolute;
-    top: 60%;
-    left: 60%;
-    transform: translate(-50%, -50%);
-    font-size: 18px;
-    margin: 0;
-}
+/* header p {
+  position: absolute;
+  top: 60%;
+  left: 60%;
+  transform: translate(-50%, -50%);
+  font-size: 18px;
+  margin: 0;
+} */
 
 /* Estilo para as seções */
 section {
-    padding: 50px 0;
+  padding: 50px;
 }
 
 /* Estilo para os títulos das seções */
 section h2 {
-    font-size: 28px;
-    margin-bottom: 20px;
-    color: var(--text3);
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: var(--text3);
 }
 
 /* Estilo para as listas nas seções */
 section ul {
-    list-style-type: none;
-    padding-left: 0;
+  list-style-type: none;
+  padding-left: 0;
 }
 
 /* Estilo para os itens de lista nas seções */
 section ul li {
-    margin-bottom: 10px;
-    list-style-type: circle;
+  margin-bottom: 10px;
+  list-style-type: circle;
 }
 
 /* Estilo para o contêiner de serviços */
 .container-servicos {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
 }
 
 /* Estilo para a seção de benefícios */
 .benefits {
-    box-shadow: 0px 0px 10px rgba(6, 31, 112, 0.5);
-    padding: 20px;
-    margin-top: 40px;
-    margin-bottom: 20px;
-    font-size: 18px;
-    text-align: justify;
-    text-align: left;
+  box-shadow: 0px 0px 10px rgba(6, 31, 112, 0.5);
+  padding: 20px;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  font-size: 18px;
+  text-align: justify;
+  text-align: left;
 }
 
 /* Estilo para as listas de benefícios */
 .benefits ul {
-    margin-left: 10px;
+  margin-left: 10px;
 }
 
 /* Estilo para o wrapper de conteúdo */
 .content-wrapper {
-    display: flex;
-    align-items: flex-start;
-    gap: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
 }
 
 /* Estilo para imagens fluidas */
 .img-fluid {
-    max-width: 90%;
-    height: auto;
-    display: block;
+  max-width: 90%;
+  height: auto;
+  display: block;
 }
 
 /* Estilo para o parágrafo */
 .paragrafo {
-    /* color: #335980;  */
-    color: var(--text3);
-    font-size: 20px;
-    font-weight: bold;
-    text-align: center;
-
+  /* color: #335980;  */
+  color: var(--text3);
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
 }
 
 /* Estilo para o elemento sr-only */
 .sr-only {
-    position: static;
-    width: auto;
-    height: auto;
-    padding: 5px;
-    background-color: var(--cor1);
-    color: var(--text1);
-    font-size: 14px;
-    font-weight: bold;
-    border-radius: 5px;
-    overflow: visible;
-    clip: auto;
+  position: static;
+  width: auto;
+  height: auto;
+  padding: 5px;
+  background-color: var(--cor1);
+  color: var(--text1);
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 5px;
+  overflow: visible;
+  clip: auto;
 }
 
 /* Estilo para o carrossel de serviços */
 .servicos-carousel {
-    background-color: var(--cor4);
-    padding: 50px 0;
+  background-color: var(--cor4);
+  padding: 50px 0;
 }
 
 /* Estilo para os itens de serviço */
 .service-item {
-    list-style: none;
-    padding-left: 20px;
-    background-image: url('imagens/gota.icon.png');
-    background-repeat: no-repeat;
-    background-position: left center;
-    background-size: 16px 16px;
-    line-height: 1.5;
-    margin-bottom: 10px;
-    padding-left: 30px;
+  list-style: none;
+  padding-left: 20px;
+  background-image: url("imagens/gota.icon.png");
+  background-repeat: no-repeat;
+  background-position: left center;
+  background-size: 16px 16px;
+  line-height: 1.5;
+  margin-bottom: 10px;
+  padding-left: 30px;
 }
 
 /* Estilo para os itens de benefício */
 .benefit-item {
-    list-style: none;
-    padding-left: 30px;
-    background-image: url('imagens/gota.icon.png');
-    background-repeat: no-repeat;
-    background-position: left center;
-    background-size: 16px 16px;
-    line-height: 1.5;
-    margin-bottom: 10px;
+  list-style: none;
+  padding-left: 30px;
+  background-image: url("imagens/gota.icon.png");
+  background-repeat: no-repeat;
+  background-position: left center;
+  background-size: 16px 16px;
+  line-height: 1.5;
+  margin-bottom: 10px;
 }
 
 /* Estilo para as imagens do carrossel */
 .carousel-item img {
-    margin: auto;
+  margin: auto;
 }
 
 /* Estilo para a seção de contato */
 .contato {
-    background-color: var(--cor2);
-    padding: 50px 0;
-    text-align: center;
+  background-color: var(--cor2);
+  padding: 50px 0;
+  text-align: center;
 }
 
 /* Estilo para o formulário de contato */
 #contatoForm textarea {
-    width: 100%;
-    padding: 10px;
-    margin-bottom: 15px;
-    border: 1px solid var(--cor2);
-    border-radius: 5px;
-    box-sizing: border-box;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid var(--cor2);
+  border-radius: 5px;
+  box-sizing: border-box;
 }
 
 /* Estilo para os campos de entrada do formulário de contato */
@@ -240,14 +384,14 @@ section ul li {
 #contatoForm input[type="email"],
 #contatoForm input[type="tel"],
 #contatoForm textarea {
-    width: calc(100% - 20px);
-    padding: 10px;
-    margin-bottom: 15px;
-    border: 1px solid var(--cor3);
-    border-radius: 5px;
-    box-sizing: border-box;
-    margin-right: 10px;
-    margin-left: 10px;
+  width: calc(100% - 20px);
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid var(--cor3);
+  border-radius: 5px;
+  box-sizing: border-box;
+  margin-right: 10px;
+  margin-left: 10px;
 }
 
 /* Estilo para os campos de entrada do formulário de contato ao passar o mouse */
@@ -255,44 +399,42 @@ section ul li {
 #contatoForm input[type="email"]:hover,
 #contatoForm input[type="tel"]:hover,
 #contatoForm textarea:hover {
-    border-color: var(--cor3);
-    box-shadow: 0 0 5px rgba(20, 130, 248, 0.5);
-    background-color: #d5eefa;
+  border-color: var(--cor3);
+  box-shadow: 0 0 5px rgba(20, 130, 248, 0.5);
+  background-color: #d5eefa;
 }
 
 /* Estilo para o botão de envio do formulário de contato */
 #contatoForm button[type="submit"] {
-    width: 40%; /* Ajuste para a largura desejada */
-    padding: 10px;
-    background-color: var(--text3);
-    color: var(--text1);
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    transition: background-color 0.3s;
-    box-sizing: border-box;
-    margin-right: 10px;
-    margin-left: 10px;
+  width: 40%; /* Ajuste para a largura desejada */
+  padding: 10px;
+  background-color: var(--text3);
+  color: var(--text1);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  box-sizing: border-box;
+  margin-right: 10px;
+  margin-left: 10px;
 }
-
 
 /* Estilo para o botão de envio do formulário de contato ao passar o mouse */
 #contatoForm button[type="submit"]:hover {
-    background-color: #0d5ca197;
+  background-color: #0d5ca197;
 }
-
 
 /* Footer */
 
 footer div {
-    background-color: var(--cor1);
-    color: #fff;
-    padding: 20px 0;
-    text-align: center;
+  background-color: var(--cor1);
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
 }
 
 footer a {
-    margin-bottom: 10px;
-    text-decoration: none;
-    color: #fff;
+  margin-bottom: 10px;
+  text-decoration: none;
+  color: #fff;
 }

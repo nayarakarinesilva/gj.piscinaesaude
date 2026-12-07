@@ -4,7 +4,7 @@
 
     /* Adicione seus estilos para telas maiores que 1440px aqui */
     .navbar .nav-link {
-        font-size: 30px;
+        font-size: 20px;
     }
 
     header h1 {
@@ -50,25 +50,25 @@
 /* Estilos para telas de até 1440px */
 @media (max-width: 1440px) {
     .navbar .nav-link {
-        font-size: 25px;
+        font-size: 18px;
     }
 
-    header h1 {
+    /* header h1 {
         font-size: 2.5rem;
         top: 30%;
         left: 5%;
         transform: translate(-50%, -50%);
         text-align: center;
         width: 90%;
-    }
+    } */
 
     header img {
         width: 80%;
     }
 
-    header p {
+    /* header p {
         font-size: 16px;
-    }
+    } */
 
     section h2 {
         font-size: 26px;
@@ -99,7 +99,7 @@
 /* Estilos para telas de até 1024px */
 @media (max-width: 1024px) {
     .navbar .nav-link {
-        font-size: 22px;
+        font-size: 18px;
     }
 
     header h1 {
@@ -120,7 +120,7 @@
 /* Estilos para telas de até 834px */
 @media (max-width: 834px) {
     .navbar .nav-link {
-        font-size: 20px;
+        font-size: 16px;
     }
 
     header h1 {
@@ -173,7 +173,7 @@
     }
 
     .navbar .nav-link {
-        font-size: 18px;
+        font-size: 16px;
     }
 
 
