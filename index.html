@@ -9,6 +9,10 @@
       rel="stylesheet"
       href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
     />
+    <link
+     rel="stylesheet"
+     href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="responsivo.css" />
     <!-- SEO -->
@@ -45,7 +49,7 @@
         <div class="navbar-actions">
           <ul class="nav-links">
             <li class="nav-item">
-              <a class="nav-link" href="#servicos">Serviços</a>
+              <a class="nav-link" href="#services">Serviços</a>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="#sobre">Sobre</a>
@@ -55,8 +59,10 @@
             </li>
           </ul>
         </div>
-        <div>
-          <button class="button-custom">Agendar Avaliação</button>
+        <div class="button-custom">
+            <a href="#contato" >
+              Agendar Avaliação
+            </a>        
         </div>
       </div>
     </nav>
@@ -67,7 +73,7 @@
       </div>
     </header>
 
-    <section id="hero-section" class="hero-section">
+    <section id="hero-section" class="hero-section js-menu">
       <div class="hero-section-container">
         <div class="hero-section-info1">
           <div class="hero-section-info1-description">
@@ -78,9 +84,17 @@
               você aproveitar cada momento.
             </p>
           </div>
-          <div>
-            <button class="button-custom">Agendar Avaliação</button>
-            <button class="button-outlined">Explorar Serviços</button>
+          <div class="hero-section-actions">
+            <div class="button-custom">
+              <a href="#contato" >
+                Agendar Avaliação
+              </a>        
+            </div>
+            <div class="button-outlined">
+              <a href="#services" >
+                Explorar Serviços
+              </a>        
+            </div>
           </div>
         </div>
         <div class="hero-section-info2">
@@ -122,35 +136,106 @@
         </div>
       </div>
     </section> -->
-
-    <section id="servicos" class="servicos">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-6">
-            <h2>SERVIÇOS OFERECIDOS</h2>
-            <div class="service-list">
-              <ul>
-                <li class="service-item">
-                  Limpeza de piscina com 2 visitas semanais
-                </li>
-                <li class="service-item">Limpeza de espelhos d'água</li>
-                <li class="service-item">
-                  Manutenção, conserto e substituição de motobombas e filtros
-                </li>
-                <li class="service-item">Troca de areia de filtro</li>
-                <li class="service-item">
-                  Consultoria presencial e a distância
-                </li>
-                <li class="service-item">
-                  Venda de produtos químicos e acessórios
-                </li>
-              </ul>
+    <hr/>
+    <section id="services" class="services">
+      <div>
+        <div class="services-container" >
+          <div class="services-info">
+            <div class="services-content">
+            <div class="services-title">
+              <p>Serviços especializados</p>
+              <h2>Serviços essenciais.</h2>
+            </div>
+            <div class="services-actions">
+              <button 
+                class="services-button active" 
+                data-content="manutencao"
+                >
+                  Manutenção
+              </button>
+              <button 
+                class="services-button" 
+                data-content="equipamentos">
+                  Equipamentos
+              </button>
+              <button 
+                class="services-button" 
+                data-content="consultoria">
+                  Consultoria
+              </button>
             </div>
           </div>
-          <div class="col-md-6">
+          <div>
+             <!-- Manutenção -->
+            <div class="services-descriptions active" id="manutencao">
+              <div class="services-card">
+                <i class="bi bi-water services-card-icon"></i>
+                <div class="services-card-content">
+                  <p class="services-card-title">Limpeza com 2 visitas semanais</p>
+                
+                  <p class="services-card-descriptions">Aspiração, escovação e ajuste químico 
+                    contínuo para água cristalina.
+                  </p>
+                </div>
+              </div>
+              <div class="services-card">
+                <i class="bi bi-droplet services-card-icon"></i>
+                <div class="services-card-content">
+                  <p class="services-card-title">Espelhos d'água</p>
+                  <p class="services-card-descriptions">Higienização delicada mantendo transparência e 
+                    brilho do revestimento.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Equipamentos -->
+            <div class="services-descriptions" id="equipamentos">
+              <div class="services-card">
+                <i class="bi bi-gear-fill"></i>
+                <div class="services-card-content">
+                  <p class="services-card-title">Manutenção de equipamentos</p>
+                  <p class="services-card-descriptions">Manutenção, conserto e substituição de motobombas e filtros.
+                </div>
+                 </p>
+              </div>
+              <div class="services-card">
+                <i class="bi bi-funnel services-card-icon"></i>
+                <div class="services-card-content">
+                  <p class="services-card-title">Manutenção de filtros</p>
+                  <p class="services-card-descriptions">Troca de areia dos filtros.
+                </div>
+                </p>
+              </div>
+            </div>
+
+            <!-- Consultoria -->
+            <div class="services-descriptions" id="consultoria">
+              <div class="services-card ">
+                <i class="bi bi-chat-dots"></i>
+                <div class="services-card-content">
+                  <p class="services-card-title">Consultoria especializada</p>
+                  <p class="services-card-descriptions">Orientação presencial ou a distância para cuidar da qualidade 
+                    e manutenção da sua piscina.
+                  </p>
+                </div>
+              </div>
+              <div class="services-card">
+                <i class="bi bi-tools services-card-icon"></i>
+                <div class="services-card-content">
+                  <p class="services-card-title">Produtos e acessórios</p>
+                  <p class="services-card-descriptions">Venda de produtos químicos e acessórios para o tratamento 
+                     e cuidado da sua piscina.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          </div>
+          <div class="services-image">
             <img
               class="img-fluid"
-              src="imagens/foto-flutuante.jpg"
+              src="imagens/image-services.jpg"
               alt="Imagem lateral"
             />
           </div>
@@ -158,16 +243,16 @@
       </div>
     </section>
 
-    <div class="paragrafo">
+    <!-- <div class="paragrafo">
       <p>
         <strong
           >Deixe a manutenção para os profissionais e desfrute de uma piscina
           sempre limpa e convidativa.</strong
         >
       </p>
-    </div>
+    </div> -->
 
-    <section id="imagens" class="servicos-carousel">
+    <section id="imagens" class="services-carousel">
       <div class="container">
         <div
           id="carouselExampleIndicators"

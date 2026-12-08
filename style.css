@@ -24,6 +24,10 @@ body {
 }
 
 .button-custom {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
   width: 180px;
   height: 50px;
   background-color: var(--text3);
@@ -38,7 +42,16 @@ body {
   background-color: var(--cor4);
 }
 
+.button-custom a {
+  text-decoration: none;
+  color: var(--text1);
+}
+
 .button-outlined {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
   width: 180px;
   height: 50px;
   background-color: var(--text1);
@@ -51,6 +64,11 @@ body {
 
 .button-outlined:hover {
   background-color: var(--bgcolor2);
+}
+
+.button-outlined a {
+  text-decoration: none;
+  color: var(--text3);
 }
 
 .logo {
@@ -182,6 +200,11 @@ header img {
   margin-top: 20px;
 }
 
+.hero-section-actions {
+  display: flex;
+  gap: 15px;
+}
+
 .hero-section-info2 {
   display: flex;
   gap: 15px;
@@ -266,10 +289,112 @@ section ul li {
 }
 
 /* Estilo para o contêiner de serviços */
-.container-servicos {
+.services {
+  width: 100%;
+  height: 618px;
+  margin: -15px auto;
+  /* padding: 0 20px; */
+  background-color: var(--bgcolor2);
+}
+
+.services-container {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
   max-width: 1200px;
   margin: 0 auto;
-  padding: 0 20px;
+}
+
+.services-info {
+  height: 100%;
+  flex: 1;
+}
+
+.services-image {
+  height: 100%;
+  flex: 1;
+}
+
+.services-image img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.services-title p {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: var(--text5);
+  font-weight: 500;
+}
+
+.services-actions {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+}
+
+.services-button {
+  width: 130px;
+  height: 38px;
+  background-color: var(--text1);
+  color: var(--text4);
+  border: solid 1px var(--borderColor);
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.services-button.active {
+  width: 130px;
+  height: 38px;
+  background-color: var(--text3);
+  color: var(--text1);
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.services-descriptions {
+  display: none;
+}
+
+.services-descriptions.active {
+  display: block;
+}
+
+.services-card {
+  display: grid;
+  grid-template-columns: 24px 1fr;
+  column-gap: 12px;
+  width: 500px;
+  background-color: var(--text1);
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+  border: solid 1px var(--borderColor);
+}
+
+.services-card-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.services-card-title {
+  font-weight: 600;
+}
+
+.services-card-icon {
+  font-size: 20px;
+  color: var(--text5);
+}
+
+.services-card-descriptions {
+  color: var(--text4);
+  font-size: 15px;
 }
 
 /* Estilo para a seção de benefícios */
