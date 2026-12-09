@@ -20,10 +20,6 @@
         width: 80%;
     }
 
-    .container-servicos {
-        margin-left: calc((100% - 1200px) / 2);
-        /* Calcula a margem esquerda para centralizar o contêiner */
-    }
 
     /* Adicionando uma largura máxima e centralizando o formulário de contato */
     #contato .contato {
@@ -52,15 +48,6 @@
     .navbar .nav-link {
         font-size: 18px;
     }
-
-    /* header h1 {
-        font-size: 2.5rem;
-        top: 30%;
-        left: 5%;
-        transform: translate(-50%, -50%);
-        text-align: center;
-        width: 90%;
-    } */
 
     header img {
         width: 80%;
@@ -163,11 +150,6 @@
         margin-bottom: 20px;
     }
 
-    .content-wrapper {
-        flex-direction: column;
-        align-items: center;
-    }
-
     .img-fluid {
         max-width: 50%;
     }
@@ -215,10 +197,6 @@
 
     .navbar .nav-link {
         font-size: 16px;
-    }
-
-    .collapse .navbar-collapse li {
-        font-size: 14px;
     }
 }
 

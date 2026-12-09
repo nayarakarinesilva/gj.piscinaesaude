@@ -1,28 +1,3 @@
-// Classe responsável por gerenciar o carrossel de imagens
-// class Carousel {
-//     constructor() {
-//         this.slides = document.querySelectorAll('.carousel-slide');
-//         this.currentSlide = 0;
-//         this.intervalId = null;
-//     }
-
-//     // Método para mostrar o próximo slide
-//     nextSlide() {
-//         this.slides[this.currentSlide].classList.remove('show');
-//         this.currentSlide = (this.currentSlide + 1) % this.slides.length;
-//         this.slides[this.currentSlide].classList.add('show');
-//     }
-
-//     // Método para iniciar a animação do carrossel
-//     startCarousel() {
-//         this.intervalId = setInterval(() => this.nextSlide(), 2000);
-//     }
-
-//     // Método para parar a animação do carrossel
-//     stopCarousel() {
-//         clearInterval(this.intervalId);
-//     }
-// }
 
 const activeButton = document.querySelectorAll(".services-button");
 const activeDescription = document.querySelectorAll(".services-descriptions");

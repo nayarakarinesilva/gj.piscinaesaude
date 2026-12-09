@@ -17,8 +17,14 @@
   --borderColor: #c0c8cb;
 }
 
-/* Definir a fonte principal para o corpo do documento */
+* {
+  box-sizing: border-box;
+}
+
+html,
 body {
+  width: 100%;
+  margin: 0;
   font-family: "Poppins", sans-serif;
   background-color: var(--bgcolor);
 }
@@ -67,8 +73,8 @@ body {
 }
 
 .button-outlined a {
-  text-decoration: none;
   color: var(--text3);
+  text-decoration: none;
 }
 
 .logo {
@@ -77,6 +83,7 @@ body {
 
 /* Estilo para os links na barra de navegação */
 .nav-link {
+  text-decoration: none;
   font-size: 16px;
   color: var(--text3);
   font-weight: bold;
@@ -84,8 +91,12 @@ body {
 }
 
 .nav-item a:hover {
-  color: var(--cor3) !important;
-  transform: translateY(-5px) !important;
+  text-decoration: underline;
+}
+
+.nav-item a:hover {
+  color: var(--cor3);
+  transform: translateY(-5px);
 }
 
 /* Estilo para o cabeçalho */
@@ -148,11 +159,13 @@ header img {
   justify-content: flex-end;
 }
 
-.navbar-actions .nav-links {
+.nav-links {
   display: flex;
   margin: 0;
   padding: 0;
   list-style: none;
+  gap: 30px;
+  text-decoration: none;
 }
 
 /* Estilo personalizado para ajustar a posição do conteúdo do cabeçalho */
@@ -163,11 +176,12 @@ header img {
 }
 
 .hero-section {
-  width: 1080px;
-  padding: 40px;
-  margin: -120px auto 0;
   position: relative;
   z-index: 1;
+  width: 100%;
+  max-width: 1080px;
+  padding: 40px;
+  margin: -120px auto 0;
 }
 
 .hero-section-container {
@@ -175,16 +189,18 @@ header img {
   flex-direction: row;
   width: 100%;
   gap: 15px;
-  margin-left: 70px;
+  margin-left: 0;
+
+  transform: translate(80px, -40px);
 }
 
 .hero-section-info1 {
   display: flex;
   flex-direction: column;
-  width: 55%;
-  height: 330px;
+  width: 50%;
+  height: 380px;
   gap: 20px;
-  padding: 30px;
+  padding: 20px;
   background-color: var(--text1);
   border: solid 1px var(--borderColor);
   border-radius: 18px;
@@ -212,8 +228,8 @@ header img {
 }
 
 .hero-section-info2-description {
-  width: 120px;
-  height: 100px;
+  width: 100px;
+  height: 98px;
   padding: 10px 20px;
   display: flex;
   flex-direction: column;
@@ -222,47 +238,18 @@ header img {
   background-color: var(--bgcolor2);
   border: solid 1px var(--borderColor);
   border-radius: 18px;
+  gap: 5px;
+}
+
+.hero-section-info2-description h4,
+.hero-section-info2-description p {
+  margin: 0;
+  padding: 0;
 }
 
 .hero-section-info2-description p {
   font-size: 12px;
 }
-
-/* Animação de pulso para o texto no cabeçalho */
-/* @keyframes pulse {
-  0% {
-    transform: scale(1);
-  }
-
-  50% {
-    transform: scale(1.1);
-  }
-
-  100% {
-    transform: scale(1);
-  }
-} */
-
-/* Estilo para o texto no cabeçalho */
-/* header h1 {
-  animation: pulse 2s infinite;
-  position: absolute;
-  top: 40%;
-  left: 10%;
-  transform: translate(-50%, -50%);
-  font-size: 40px;
-  margin: 0;
-} */
-
-/* Estilo para o parágrafo no cabeçalho */
-/* header p {
-  position: absolute;
-  top: 60%;
-  left: 60%;
-  transform: translate(-50%, -50%);
-  font-size: 18px;
-  margin: 0;
-} */
 
 /* Estilo para as seções */
 section {
@@ -291,14 +278,13 @@ section ul li {
 /* Estilo para o contêiner de serviços */
 .services {
   width: 100%;
-  height: 618px;
-  margin: -15px auto;
-  /* padding: 0 20px; */
+  height: 650px;
+  margin: -7px auto;
   background-color: var(--bgcolor2);
 }
 
 .services-container {
-  height: 100%;
+  height: 615px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -315,15 +301,18 @@ section ul li {
 .services-image {
   height: 100%;
   flex: 1;
+  min-width: 0;
 }
 
 .services-image img {
+  display: block;
   width: 100%;
   height: 450px;
   object-fit: cover;
+  object-position: center 80%;
   border-radius: 20px;
+  margin-top: 30px;
 }
-
 .services-title p {
   font-size: 12px;
   text-transform: uppercase;
@@ -370,7 +359,8 @@ section ul li {
   display: grid;
   grid-template-columns: 24px 1fr;
   column-gap: 12px;
-  width: 500px;
+  width: 100%;
+  max-width: 500px;
   background-color: var(--text1);
   padding: 20px;
   border-radius: 12px;
@@ -390,6 +380,7 @@ section ul li {
 .services-card-icon {
   font-size: 20px;
   color: var(--text5);
+  margin-top: 15px;
 }
 
 .services-card-descriptions {
@@ -397,101 +388,81 @@ section ul li {
   font-size: 15px;
 }
 
-/* Estilo para a seção de benefícios */
-.benefits {
-  box-shadow: 0px 0px 10px rgba(6, 31, 112, 0.5);
-  padding: 20px;
-  margin-top: 40px;
-  margin-bottom: 20px;
-  font-size: 18px;
-  text-align: justify;
-  text-align: left;
-}
-
-/* Estilo para as listas de benefícios */
-.benefits ul {
-  margin-left: 10px;
-}
-
-/* Estilo para o wrapper de conteúdo */
-.content-wrapper {
+/* Estilo para o contêiner de serviços */
+.about {
+  width: 100%;
+  height: 517px;
   display: flex;
-  align-items: flex-start;
-  gap: 20px;
+  align-items: center;
+  background-color: var(--text3);
 }
 
-/* Estilo para imagens fluidas */
-.img-fluid {
-  max-width: 90%;
-  height: auto;
-  display: block;
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 1000px;
+  gap: 40px;
 }
 
-/* Estilo para o parágrafo */
-.paragrafo {
-  /* color: #335980;  */
-  color: var(--text3);
-  font-size: 20px;
-  font-weight: bold;
-  text-align: center;
+.about-info {
+  height: 100%;
+  flex: 1;
 }
 
-/* Estilo para o elemento sr-only */
-.sr-only {
-  position: static;
-  width: auto;
-  height: auto;
-  padding: 5px;
-  background-color: var(--cor1);
+.about-image {
+  height: 100%;
+  flex: 1;
+}
+
+.about-image img {
+  width: 100%;
+  height: 350px;
+  /* object-fit: cover; */
+  border-radius: 20px;
+}
+
+.about-subtitle {
+  font-size: 12px;
+  text-transform: uppercase;
   color: var(--text1);
-  font-size: 14px;
-  font-weight: bold;
-  border-radius: 5px;
-  overflow: visible;
-  clip: auto;
+  font-weight: 500;
 }
 
-/* Estilo para o carrossel de serviços */
-.servicos-carousel {
-  background-color: var(--cor4);
-  padding: 50px 0;
+.about-title h2 {
+  color: var(--text1);
 }
 
-/* Estilo para os itens de serviço */
-.service-item {
-  list-style: none;
-  padding-left: 20px;
-  background-image: url("imagens/gota.icon.png");
-  background-repeat: no-repeat;
-  background-position: left center;
-  background-size: 16px 16px;
-  line-height: 1.5;
-  margin-bottom: 10px;
-  padding-left: 30px;
+.about-descriptions {
+  color: var(--text1);
 }
 
-/* Estilo para os itens de benefício */
-.benefit-item {
-  list-style: none;
-  padding-left: 30px;
-  background-image: url("imagens/gota.icon.png");
-  background-repeat: no-repeat;
-  background-position: left center;
-  background-size: 16px 16px;
-  line-height: 1.5;
-  margin-bottom: 10px;
-}
-
-/* Estilo para as imagens do carrossel */
-.carousel-item img {
-  margin: auto;
+.about-info-icon {
+  font-size: 20px;
+  color: var(--text3);
+  margin-left: 10px;
 }
 
 /* Estilo para a seção de contato */
 .contato {
-  background-color: var(--cor2);
+  background-color: var(--bgcolor);
   padding: 50px 0;
   text-align: center;
+}
+
+.contato-subtitle {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: var(--text5);
+  font-weight: 500;
+}
+
+.contato-title h2 {
+  color: var(--cor1);
+}
+
+.contato-descriptions {
+  color: var(--text4);
 }
 
 /* Estilo para o formulário de contato */
