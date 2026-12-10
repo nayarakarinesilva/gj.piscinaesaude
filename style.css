@@ -81,6 +81,12 @@ body {
   width: 10%;
 }
 
+.iconsCustom {
+  font-size: 20px;
+  color: var(--text5);
+  margin-top: 15px;
+}
+
 /* Estilo para os links na barra de navegação */
 .nav-link {
   text-decoration: none;
@@ -198,7 +204,7 @@ header img {
   display: flex;
   flex-direction: column;
   width: 50%;
-  height: 380px;
+  height: 420px;
   gap: 20px;
   padding: 20px;
   background-color: var(--text1);
@@ -207,7 +213,7 @@ header img {
 }
 
 .hero-section-info1-description h6 {
-  font-size: 12px;
+  font-size: 14px;
   color: var(--text5);
 }
 
@@ -314,7 +320,7 @@ section ul li {
   margin-top: 30px;
 }
 .services-title p {
-  font-size: 12px;
+  font-size: 14px;
   text-transform: uppercase;
   color: var(--text5);
   font-weight: 500;
@@ -377,12 +383,6 @@ section ul li {
   font-weight: 600;
 }
 
-.services-card-icon {
-  font-size: 20px;
-  color: var(--text5);
-  margin-top: 15px;
-}
-
 .services-card-descriptions {
   color: var(--text4);
   font-size: 15px;
@@ -423,7 +423,7 @@ section ul li {
 }
 
 .about-subtitle {
-  font-size: 12px;
+  font-size: 14px;
   text-transform: uppercase;
   color: var(--text1);
   font-weight: 500;
@@ -443,43 +443,131 @@ section ul li {
   margin-left: 10px;
 }
 
-/* Estilo para a seção de contato */
-.contato {
+/* Estilo para a seção de contact */
+.contact {
+  max-width: 1100px;
+  height: 650px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
   background-color: var(--bgcolor);
-  padding: 50px 0;
-  text-align: center;
+  /* padding: 50px 0; */
+  gap: 25px;
 }
 
-.contato-subtitle {
-  font-size: 12px;
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-subtitle {
+  font-size: 14px;
   text-transform: uppercase;
   color: var(--text5);
   font-weight: 500;
 }
 
-.contato-title h2 {
+.contact-title h2 {
   color: var(--cor1);
 }
 
-.contato-descriptions {
+.contact-descriptions {
   color: var(--text4);
 }
 
-/* Estilo para o formulário de contato */
-#contatoForm textarea {
+.contact-info-phone,
+.contact-info-email,
+.contact-info-instagram {
+  width: 435px;
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--bgcolor2);
+  border: solid 1px var(--borderColor);
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.contact-phone,
+.contact-email,
+.contact-info-instagram {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact-phone a,
+.contact-email p,
+.contact-info-instagram a {
+  color: var(--text2);
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.contact-form-container {
+  width: 100%;
+  background-color: var(--text1);
+  border: solid 1px var(--borderColor);
+  border-radius: 16px;
+  padding: 10px;
+}
+
+.contact-form {
+  padding: 20px;
+}
+
+.contact-form-group1 {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.contact-form-group2 {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form-group-info label {
+  font-size: 14px;
+}
+
+.contact-form-group-info input,
+.contact-form-group-info textarea {
+  width: 100%;
+  padding: 14px 16px;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--textColor);
+  border: 1px solid var(--borderColor);
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.contact-form-button {
+  width: 50%;
+  margin-top: 20px;
+}
+
+/* ! REVER */
+
+/* Estilo para o formulário de contact */
+/* #contactForm textarea {
   width: 100%;
   padding: 10px;
   margin-bottom: 15px;
   border: 1px solid var(--cor2);
   border-radius: 5px;
   box-sizing: border-box;
-}
+} */
 
-/* Estilo para os campos de entrada do formulário de contato */
-#contatoForm input[type="text"],
-#contatoForm input[type="email"],
-#contatoForm input[type="tel"],
-#contatoForm textarea {
+/* Estilo para os campos de entrada do formulário de contact */
+/* #contactForm input[type="text"],
+#contactForm input[type="email"],
+#contactForm input[type="tel"],
+#contactForm textarea {
   width: calc(100% - 20px);
   padding: 10px;
   margin-bottom: 15px;
@@ -488,20 +576,20 @@ section ul li {
   box-sizing: border-box;
   margin-right: 10px;
   margin-left: 10px;
-}
+} */
 
-/* Estilo para os campos de entrada do formulário de contato ao passar o mouse */
-#contatoForm input[type="text"]:hover,
-#contatoForm input[type="email"]:hover,
-#contatoForm input[type="tel"]:hover,
-#contatoForm textarea:hover {
+/* Estilo para os campos de entrada do formulário de contact ao passar o mouse */
+/* #contactForm input[type="text"]:hover,
+#contactForm input[type="email"]:hover,
+#contactForm input[type="tel"]:hover,
+#contactForm textarea:hover {
   border-color: var(--cor3);
   box-shadow: 0 0 5px rgba(20, 130, 248, 0.5);
   background-color: #d5eefa;
-}
+} */
 
-/* Estilo para o botão de envio do formulário de contato */
-#contatoForm button[type="submit"] {
+/* Estilo para o botão de envio do formulário de contact */
+#contactForm button[type="submit"] {
   width: 40%; /* Ajuste para a largura desejada */
   padding: 10px;
   background-color: var(--text3);
@@ -515,10 +603,12 @@ section ul li {
   margin-left: 10px;
 }
 
-/* Estilo para o botão de envio do formulário de contato ao passar o mouse */
-#contatoForm button[type="submit"]:hover {
+/* Estilo para o botão de envio do formulário de contact ao passar o mouse */
+/* #contactForm button[type="submit"]:hover {
   background-color: #0d5ca197;
-}
+} */
+
+/* ! REVER */
 
 /* Footer */
 
